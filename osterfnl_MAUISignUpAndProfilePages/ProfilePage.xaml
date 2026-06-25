@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="osterfnl_MAUISignUpAndProfilePages.ProfilePage"
+             BackgroundColor="#F5F6FA"
+             Title="User Profile">
+
+    <VerticalStackLayout Padding="24" Spacing="20" VerticalOptions="Center" HorizontalOptions="Center">
+
+        <Image Source="male.png" WidthRequest="100" HeightRequest="100" HorizontalOptions="Center"/>
+
+        <Label Text="Account Created Successfully!" 
+               FontSize="22" 
+               FontAttributes="Bold" 
+               TextColor="Green" 
+               HorizontalOptions="Center" 
+               HorizontalTextAlignment="Center"/>
+
+        <Frame BackgroundColor="White" CornerRadius="12" Padding="20" WidthRequest="300">
+            <VerticalStackLayout Spacing="12">
+                <HorizontalStackLayout Spacing="10">
+                    <Label Text="Username:" FontAttributes="Bold" TextColor="#5A636A"/>
+                    <Label x:Name="UsernameDisplay" TextColor="#1E272C"/>
+                </HorizontalStackLayout>
+
+                <HorizontalStackLayout Spacing="10">
+                    <Label Text="Email:" FontAttributes="Bold" TextColor="#5A636A"/>
+                    <Label x:Name="EmailDisplay" TextColor="#1E272C"/>
+                </HorizontalStackLayout>
+            </VerticalStackLayout>
+        </Frame>
+
+        <Button Text="Sign Out"
+                Clicked="OnSignOutClicked"
+                BackgroundColor="#D53369"
+                TextColor="White"
+                FontSize="16"
+                FontAttributes="Bold"
+                CornerRadius="12"
+                HeightRequest="50"
+                WidthRequest="200"
+                Margin="0,20,0,0"/>
+
+    </VerticalStackLayout>
+</ContentPage>
